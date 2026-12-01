@@ -1,0 +1,10 @@
+version: 2
+
+models:
+  - name: dim_vendors
+    description: "This table contains vendor information."
+    columns:
+      - name: vendor_id
+        description: "The unique identifier for each vendor"
+      - name: vendor_name
+        description: "Full name of the vendor"
