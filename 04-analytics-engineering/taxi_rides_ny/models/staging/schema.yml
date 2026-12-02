@@ -9,10 +9,14 @@ sources:
     tables:
       - name: green_tripdata
         identifier: green_tripdata_2019_2020
-        description: Row green taxi data for years 2019 and 2020
+        description: Raw green taxi data for years 2019 and 2020
         columns: 
           - name: vendorid
             description: id of vendor 
       - name: yellow_tripdata
         identifier: yellow_tripdata_2019_2020
-        description: Row yellow taxi data for years 2019 and 2020
+        description: Raw yellow taxi data for years 2019 and 2020
+
+      - name: fhv_tripdata
+        identifier: fhv_tripdata_2019
+        description: "Raw for hire vehicle trip data for year 2019"

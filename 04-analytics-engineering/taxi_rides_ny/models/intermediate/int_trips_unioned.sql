@@ -1,14 +1,12 @@
 with green_tripdata as (
-    select 
-        unique_row_id,      
+    select      
         vendor_id,
         rate_code_id,
         pickup_location_id,
         dropoff_location_id,
         pickup_datetime,
         dropoff_datetime,
-        source_filename,
-        cast(store_and_fwd_flag = 'Y' as bool) as store_and_fwd_flag,
+        store_and_fwd_flag,
         trip_type,
         passenger_count,
         trip_distance,      
@@ -28,16 +26,14 @@ with green_tripdata as (
 ),
 
 yellow_tripdata as (
-    select 
-        unique_row_id,     
+    select     
         vendor_id,
         rate_code_id,
         pickup_location_id,
         dropoff_location_id,      
         pickup_datetime,
-        dropoff_datetime,    
-        source_filename,     
-        cast(store_and_fwd_flag = 'Y' as bool) as store_and_fwd_flag,
+        dropoff_datetime,       
+        store_and_fwd_flag,
         cast(1 as int) as trip_type,
         passenger_count,
         trip_distance,

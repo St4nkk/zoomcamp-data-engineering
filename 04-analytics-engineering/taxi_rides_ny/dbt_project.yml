@@ -39,10 +39,16 @@ models:
   taxi_rides_ny:
     staging:
       +schema: staging
-      +materialized: table
+      +materialized: view 
+
     intermediate:
       +schema: intermediate
       +materialized: table
+
     marts:
       +schema: marts
-      +materialized: view
+      +materialized: table 
+
+seeds:
+  taxi_rides_ny: 
+    +schema: seeds
